@@ -1,2 +1,7 @@
-# first-project
-my first GitHub repository
+# hello
+I am Mahendra Kumar
+currently learning:
+GitHub
+Web Development
+AI Basics
+this is my first repository.
